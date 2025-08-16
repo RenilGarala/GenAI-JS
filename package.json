@@ -1,0 +1,16 @@
+{
+  "name": "tokenizer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "js-tiktoken": "^1.0.0",
+    "llama3-tokenizer-js": "^1.2.0"
+  }
+}
